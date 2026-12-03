@@ -607,6 +607,12 @@ input::placeholder {
 .footer-input .button {
   flex: 0 0 30%;
   padding: 1vw;
+  transition: color 0.3s ease;
+}
+
+.footer-input .button:hover {
+  background: var(--pink);
+  color: var(--gold);
 }
 
 .footer-main h3 {
